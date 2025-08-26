@@ -1,0 +1,149 @@
+body{
+    padding:0;
+    position:fixed;
+    width:100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+.answer_screen{
+    width:100%;
+    /* background-color: black; */
+    padding:0;
+    outline:none;
+    height:50%;
+    border:none;
+    position:fixed;
+    left:0;
+    right:0;
+    top:0;
+    overflow:none;
+    color:white;
+}
+
+.answer{
+    display:block;
+    position:absolute;
+    bottom:0;
+    width:97%;
+    height:20%;
+    color:white;
+    font-size:20px;
+    background-color: transparent;
+    outline: none;
+    border:none;
+    text-align: right;
+    border: 1px solid #ffffff;
+}
+
+.inputs{
+    width:100%;
+    background-color: black;
+    /* background-color: rgb(105, 104, 104); */
+    padding:0;
+    outline:none;
+    height:50%;
+    border:none;
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    overflow:hidden;
+}
+
+.top_func{
+    width:100%;
+    height:20%;
+    display:block;
+    /* background-color: aqua; */
+    overflow:hidden;
+}
+
+.func{
+    color:green;
+    font-size: 25px;
+    width:20%;
+    display:inline-block;
+    margin-right: 2%;
+    margin-left: 2%;
+    margin-top:15px;
+    height:60%;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    border-color: black;
+    background-color: black;
+    transition:ease-in-out 0.5s;
+}
+
+.func:hover, .math:hover, .num:hover{
+    background-color:rgb(36, 34, 34);
+    transition:ease-in-out 0.2s;
+}
+
+.num_inputs{
+    position:absolute;
+    left:0;
+    bottom:0;
+    height:80%;
+    /* background-color: red; */
+    width: 73%;
+}
+
+.num{
+    overflow:hidden;
+    display: inline-block;
+    color:white;
+    font-size: 25px;
+    width:27%;
+    margin-right: 2%;
+    margin-left: 2%;
+    margin-top:15px;
+    height:18%;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    border-color: black;
+    background-color: black;
+    transition:ease-in-out 0.5s;
+}
+
+
+
+.side_func{
+    position:absolute;
+    right:0;
+    bottom:0;
+    height:80%;
+    /* background-color: rgb(141, 80, 80); */
+    width: 26%;
+    overflow:hidden;
+}
+
+.math{
+    color:green;
+    font-size: 25px;
+    width:80%;
+    display:block;
+    margin-right: 5px;
+    margin-left: 10px;
+    margin-top:15px;
+    height:20%;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    border-color: black;
+    background-color: black;
+    transition:ease-in-out 0.5s;
+}
+
+.equal{
+    height:40%;
+    background-color: rgb(39, 146, 44);
+    color:white;
+}
+
+.equal:hover{
+    background-color: rgb(31, 77, 33);
+}

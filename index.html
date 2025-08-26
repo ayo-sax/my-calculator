@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="answer_screen">
+        <input type="text" id="answer" class="answer" readonly>
+    </div>
+
+    <div class="inputs" id="josh">
+        <div class="top_func">
+            <button onclick="clearDisplay()"class="func" id="clear">C</button>
+            <button onclick="appendvalue('/')"class="func" id="divide">/</button>
+            <button onclick="appendvalue('*')"class="funcgit init" id="multiply">x</button>
+        <div class="num_inputs">
+            <button onclick="appendvalue('7')" class="num" id="num">7</button>
+            <button onclick="appendvalue('8')" class="num" id="num">8</button>
+            <button onclick="appendvalue('9')" class="num" id="num">9</button>
+            <button onclick="appendvalue('4')" class="num" id="num">4</button>
+            <button onclick="appendvalue('5')" class="num" id="num">5</button>
+            <button onclick="appendvalue('6')" class="num" id="num">6</button>
+            <button onclick="appendvalue('1')" class="num" id="num">1</button>
+            <button onclick="appendvalue('2')" class="num" id="num">2</button>
+            <button onclick="appendvalue('3')" class="num" id="num">3</button>
+            <button onclick="appendvalue('%')" class="num" id="percent">%</button>
+            <button onclick="appendvalue('0')" class="num" id="num">0</button>
+            <button onclick="appendvalue('.')" class="num" id="decimal">.</button>
+        </div>
+        <div class="side_func">
+            <button onclick="appendvalue('-')"class="math" id="minus">-</button>
+            <button onclick="appendvalue('+')"class="math" id="plus">+</button>
+            <button onclick="calculate()" class="math equal" id="equals">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
